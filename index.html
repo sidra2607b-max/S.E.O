@@ -1,0 +1,1585 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SEO Master Academy</title>
+
+<meta name="description" content="Complete SEO learning website covering White Hat, Black Hat, Grey Hat, On Page, Off Page, Technical SEO and Mobile SEO.">
+
+<meta name="keywords" content="SEO, White Hat SEO, Black Hat SEO, Grey Hat SEO, Moz, Ahrefs, Semrush, Mobile SEO">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* BASIC DESIGN */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#202641;
+    color:#eeeaff;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:linear-gradient(90deg,#151b35,#39375b);
+    padding:15px;
+    border-bottom:2px solid #8174b5;
+}
+
+.navbar-brand{
+    color:#c4b5ff !important;
+    font-size:27px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:#eeeaff !important;
+    font-size:15px;
+    font-weight:bold;
+    padding:10px !important;
+}
+
+.nav-link:hover{
+    color:#9cddff !important;
+    background:#48436b;
+    border-radius:8px;
+}
+
+/* HOME BANNER */
+
+.hero{
+    background:linear-gradient(120deg,#18213e,#51428c,#375f87);
+    padding:100px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:bold;
+    color:#e1d6ff;
+    text-shadow:2px 3px 10px #151b35;
+}
+
+.hero p{
+    font-size:20px;
+    max-width:800px;
+    margin:20px auto;
+    line-height:1.8;
+    color:#d6e5ff;
+}
+
+.hero-btn{
+    display:inline-block;
+    background:#b9afe0;
+    color:#18213e;
+    padding:14px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-top:15px;
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    background:#a6c8e5;
+    transform:scale(1.05);
+}
+
+/* SECTIONS */
+
+.section{
+    padding:60px 20px;
+    background:linear-gradient(135deg,#252b48,#39375b);
+    scroll-margin-top:90px;
+}
+
+.alternate{
+    background:linear-gradient(135deg,#343052,#263b57);
+}
+
+.section-title{
+    text-align:center;
+    color:#d8caff;
+    font-size:34px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#c2d4ed;
+    font-size:17px;
+    margin-bottom:35px;
+}
+
+/* CARDS */
+
+.seo-card{
+    background:linear-gradient(145deg,#4b4774,#363b60);
+    border:1px solid #8174b5;
+    border-top:5px solid #b9afe0;
+    border-radius:18px;
+    padding:25px;
+    height:100%;
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+    transition:0.3s;
+}
+
+.seo-card:hover{
+    transform:translateY(-6px);
+    border-color:#a6c8e5;
+    box-shadow:0 12px 25px rgba(0,0,0,0.35);
+}
+
+.seo-card h3{
+    color:#d8caff;
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.seo-card h5{
+    color:#a6d9ff;
+    margin-top:18px;
+    font-weight:bold;
+}
+
+.seo-card p{
+    color:#eeeaff;
+    line-height:1.8;
+}
+
+.seo-card ul{
+    color:#d5dff5;
+    line-height:2;
+    padding-left:22px;
+}
+
+/* IMAGES */
+
+.topic-img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:12px;
+    margin-bottom:20px;
+    border:2px solid #8174b5;
+}
+
+/* SPECIAL COLOURS */
+
+.black-card{
+    border-top:5px solid #171925;
+    background:linear-gradient(145deg,#353746,#242635);
+}
+
+.white-card{
+    border-top:5px solid #8fcaff;
+    background:linear-gradient(145deg,#3d5677,#30415e);
+}
+
+.grey-card{
+    border-top:5px solid #b9a6d8;
+    background:linear-gradient(145deg,#51486b,#39344f);
+}
+
+/* EXAMPLE BOX */
+
+.example{
+    background:#293a58;
+    border-left:5px solid #8fcaff;
+    padding:16px;
+    border-radius:8px;
+    color:#d6eaff;
+    margin-top:20px;
+    line-height:1.7;
+}
+
+/* TABLE DESIGN */
+
+.table-box{
+    background:#383b60;
+    border:1px solid #8174b5;
+    padding:22px;
+    border-radius:16px;
+    margin-top:30px;
+    overflow-x:auto;
+}
+
+.table-box h4{
+    color:#d8caff;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.table{
+    margin-bottom:0;
+    --bs-table-bg:#45446d;
+    --bs-table-color:#eeeaff;
+    --bs-table-border-color:#8174b5;
+}
+
+.table th{
+    background:#252b48 !important;
+    color:#d8caff !important;
+    padding:15px;
+}
+
+.table td{
+    padding:15px;
+    vertical-align:middle;
+}
+
+.table tbody tr:nth-child(even) td{
+    background:#393d62;
+}
+
+/* CODE BOX */
+
+pre{
+    background:#202641;
+    color:#a9e3ff;
+    padding:18px;
+    border-radius:10px;
+    overflow:auto;
+    border:1px solid #8174b5;
+}
+
+/* BUTTONS */
+
+.tool-btn{
+    display:inline-block;
+    background:#b9afe0;
+    color:#202641;
+    padding:10px 20px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.tool-btn:hover{
+    background:#a6c8e5;
+    color:#18213e;
+}
+
+/* FOOTER */
+
+footer{
+    background:linear-gradient(90deg,#151b35,#39375b);
+    text-align:center;
+    padding:35px;
+    color:#d8caff;
+    border-top:2px solid #8174b5;
+}
+
+footer h3{
+    font-weight:bold;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero{
+        padding:65px 15px;
+    }
+
+    .hero h1{
+        font-size:36px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .section-title{
+        font-size:26px;
+    }
+
+    .section{
+        padding:40px 12px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="#home">
+SEO MASTER
+</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#home">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#hat">Hat SEO</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#onpage">On/Off Page</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#local">Localization</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#technical">Technical SEO</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#authority">DA/PA</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#tools">Tools</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#mobile">Mobile SEO</a>
+</li>
+
+</ul>
+</div>
+</div>
+</nav>
+
+
+<!-- HOME SECTION -->
+
+<section class="hero" id="home">
+
+<h1>SEO MASTER ACADEMY</h1>
+
+<p>
+Welcome to the complete SEO learning website.
+Learn different types of Search Engine Optimization,
+SEO techniques, technical SEO, authority metrics,
+SEO tools and mobile optimization.
+</p>
+
+<a href="#hat" class="hero-btn">
+Explore SEO Topics
+</a>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-title">What is SEO?</h2>
+
+<p class="subtitle">
+Search Engine Optimization
+</p>
+
+<div class="seo-card">
+
+<p>
+SEO stands for Search Engine Optimization.
+It is the process of improving a website's visibility
+in search engine results such as Google.
+SEO helps websites attract organic traffic,
+improve user experience and reach relevant audiences.
+</p>
+
+<h5>Importance of SEO</h5>
+
+<ul>
+<li>Increase organic traffic</li>
+<li>Improve search engine visibility</li>
+<li>Improve website ranking</li>
+<li>Build brand awareness</li>
+<li>Improve user experience</li>
+<li>Reach more customers</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+When a user searches for "Best Mobile Phones in Pakistan",
+SEO helps a relevant mobile shopping website appear
+in search engine results.
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- BLACK WHITE GREY HAT SEO -->
+
+<section class="section alternate" id="hat">
+
+<div class="container">
+
+<h2 class="section-title">
+Black Hat vs White Hat vs Grey Hat SEO
+</h2>
+
+<p class="subtitle">
+Three different approaches to Search Engine Optimization.
+</p>
+
+<div class="row g-4">
+
+<!-- BLACK HAT -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="seo-card black-card">
+
+<h3>Black Hat SEO</h3>
+
+<p>
+Black Hat SEO is an unethical SEO technique
+that uses manipulative methods to improve
+website rankings by violating search engine
+spam policies.
+</p>
+
+<h5>Techniques</h5>
+
+<ul>
+<li>Keyword Stuffing</li>
+<li>Hidden Text</li>
+<li>Cloaking</li>
+<li>Link Spam</li>
+<li>Doorway Pages</li>
+</ul>
+
+<h5>Disadvantages</h5>
+
+<ul>
+<li>High risk of penalties</li>
+<li>Ranking may decrease</li>
+<li>Loss of website traffic</li>
+<li>Unreliable long-term results</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+Repeating the same keyword excessively
+to manipulate search rankings.
+</div>
+
+</div>
+</div>
+
+
+<!-- WHITE HAT -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="seo-card white-card">
+
+<h3>White Hat SEO</h3>
+
+<p>
+White Hat SEO is an ethical optimization
+technique that follows search engine guidelines
+and focuses on providing useful content
+to users.
+</p>
+
+<h5>Techniques</h5>
+
+<ul>
+<li>Quality Content</li>
+<li>Keyword Research</li>
+<li>Natural Backlinks</li>
+<li>Mobile Friendly Design</li>
+<li>Website Speed Optimization</li>
+</ul>
+
+<h5>Advantages</h5>
+
+<ul>
+<li>Long-term growth</li>
+<li>Better user experience</li>
+<li>Lower spam penalty risk</li>
+<li>Improved website reputation</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+Writing helpful articles with relevant
+keywords and proper headings.
+</div>
+
+</div>
+</div>
+
+
+<!-- GREY HAT -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="seo-card grey-card">
+
+<h3>Grey Hat SEO</h3>
+
+<p>
+Grey Hat SEO refers to questionable
+optimization practices that fall between
+White Hat and Black Hat SEO.
+These methods may involve uncertainty
+and potential risks.
+</p>
+
+<h5>Techniques</h5>
+
+<ul>
+<li>Aggressive Link Building</li>
+<li>Questionable Guest Posting</li>
+<li>Over-Optimization</li>
+<li>Risky SEO Experiments</li>
+</ul>
+
+<h5>Disadvantages</h5>
+
+<ul>
+<li>Uncertain results</li>
+<li>Possible penalties</li>
+<li>Ranking fluctuations</li>
+<li>Long-term risk</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+Using aggressive link-building methods
+that may violate search engine policies.
+</div>
+
+</div>
+</div>
+
+</div>
+
+<!-- COMPARISON TABLE -->
+
+<div class="table-box">
+
+<h4>Hat SEO Comparison</h4>
+
+<table class="table table-bordered">
+
+<thead>
+<tr>
+<th>Feature</th>
+<th>Black Hat</th>
+<th>White Hat</th>
+<th>Grey Hat</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Method</td>
+<td>Unethical</td>
+<td>Ethical</td>
+<td>Questionable</td>
+</tr>
+
+<tr>
+<td>Risk</td>
+<td>High</td>
+<td>Low</td>
+<td>Medium to High</td>
+</tr>
+
+<tr>
+<td>Guidelines</td>
+<td>Violates</td>
+<td>Follows</td>
+<td>Depends on method</td>
+</tr>
+
+<tr>
+<td>Results</td>
+<td>Unreliable</td>
+<td>Long-term focus</td>
+<td>Uncertain</td>
+</tr>
+
+<tr>
+<td>Recommendation</td>
+<td>Avoid</td>
+<td>Recommended</td>
+<td>Use caution</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+
+<!-- ON PAGE OFF PAGE SEO -->
+
+<section class="section" id="onpage">
+
+<div class="container">
+
+<h2 class="section-title">
+On-Page SEO vs Off-Page SEO
+</h2>
+
+<p class="subtitle">
+Optimization inside and outside a website.
+</p>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<div class="seo-card">
+
+<h3>On-Page SEO</h3>
+
+<p>
+On-Page SEO is the process of optimizing
+elements inside a website to improve
+its search engine visibility.
+</p>
+
+<h5>On-Page SEO Techniques</h5>
+
+<ul>
+<li>Title Tags</li>
+<li>Meta Description</li>
+<li>Heading Tags (H1, H2, H3)</li>
+<li>Image Alt Text</li>
+<li>Keyword Optimization</li>
+<li>Internal Linking</li>
+<li>Quality Content</li>
+<li>URL Optimization</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+Adding a proper title, meta description,
+keywords and image alt text to a
+mobile shopping website.
+</div>
+
+</div>
+</div>
+
+
+<div class="col-md-6">
+
+<div class="seo-card">
+
+<h3>Off-Page SEO</h3>
+
+<p>
+Off-Page SEO includes activities performed
+outside a website to improve its reputation,
+authority and search engine visibility.
+</p>
+
+<h5>Off-Page SEO Techniques</h5>
+
+<ul>
+<li>Backlink Building</li>
+<li>Guest Posting</li>
+<li>Social Media Promotion</li>
+<li>Brand Mentions</li>
+<li>Online PR</li>
+<li>Business Listings</li>
+<li>Content Promotion</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+A trusted website publishes an article
+containing a link to your website.
+</div>
+
+</div>
+</div>
+
+</div>
+
+<div class="table-box">
+
+<h4>On-Page vs Off-Page Comparison</h4>
+
+<table class="table table-bordered">
+
+<thead>
+<tr>
+<th>On-Page SEO</th>
+<th>Off-Page SEO</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Inside the website</td>
+<td>Outside the website</td>
+</tr>
+
+<tr>
+<td>Content Optimization</td>
+<td>Reputation Building</td>
+</tr>
+
+<tr>
+<td>Meta Tags</td>
+<td>Backlinks</td>
+</tr>
+
+<tr>
+<td>Internal Links</td>
+<td>External Mentions</td>
+</tr>
+
+<tr>
+<td>More direct control</td>
+<td>Less direct control</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
+</div>
+</section>
+
+
+<!-- LOCALIZATION GLOBALIZATION -->
+
+<section class="section alternate" id="local">
+
+<div class="container">
+
+<h2 class="section-title">
+Localization vs Globalization
+</h2>
+
+<p class="subtitle">
+Local and international website optimization.
+</p>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<div class="seo-card">
+
+<h3>Localization</h3>
+
+<p>
+Localization means adapting website content
+according to the language, culture, currency
+and requirements of a specific local audience.
+</p>
+
+<h5>Features</h5>
+
+<ul>
+<li>Local Language</li>
+<li>Local Currency</li>
+<li>Local Keywords</li>
+<li>Local Culture</li>
+<li>Regional Content</li>
+<li>Local Business Information</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+A shopping website displaying prices
+in Pakistani Rupees and providing
+delivery information for Karachi.
+</div>
+
+</div>
+</div>
+
+
+<div class="col-md-6">
+
+<div class="seo-card">
+
+<h3>Globalization</h3>
+
+<p>
+Globalization means preparing a website,
+product or service to reach audiences
+in different countries and international
+markets.
+</p>
+
+<h5>Features</h5>
+
+<ul>
+<li>International Audience</li>
+<li>Multiple Languages</li>
+<li>International Currencies</li>
+<li>Global Marketing</li>
+<li>International SEO</li>
+<li>Worldwide Accessibility</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+An online shopping website serving
+customers in Pakistan, USA, UK and UAE.
+</div>
+
+</div>
+</div>
+
+</div>
+
+<div class="table-box">
+
+<h4>Comparison Table</h4>
+
+<table class="table table-bordered">
+
+<thead>
+<tr>
+<th>Localization</th>
+<th>Globalization</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Specific region</td>
+<td>International markets</td>
+</tr>
+
+<tr>
+<td>Local language</td>
+<td>Multiple languages</td>
+</tr>
+
+<tr>
+<td>Regional currency</td>
+<td>Multiple currencies</td>
+</tr>
+
+<tr>
+<td>Local audience</td>
+<td>Worldwide audience</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
+</div>
+</section>
+
+
+<!-- ROBOTS AND SITEMAP -->
+
+<section class="section" id="technical">
+
+<div class="container">
+
+<h2 class="section-title">
+Robots.txt vs Sitemap.xml
+</h2>
+
+<p class="subtitle">
+Important files used in Technical SEO.
+</p>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<div class="seo-card">
+
+<h3>Robots.txt</h3>
+
+<p>
+Robots.txt is a text file that provides
+instructions to search engine crawlers
+about which URLs they should or should
+not crawl.
+</p>
+
+<h5>Functions</h5>
+
+<ul>
+<li>Controls crawler access</li>
+<li>Provides crawling instructions</li>
+<li>Restricts crawling of selected paths</li>
+<li>Can specify sitemap location</li>
+<li>Placed in root directory</li>
+</ul>
+
+<h5>Example Code</h5>
+
+<pre>
+User-agent: *
+Disallow: /admin/
+
+Sitemap: https://example.com/sitemap.xml
+</pre>
+
+<div class="example">
+<strong>Explanation:</strong>
+User-agent: * means all crawlers.
+
+Disallow: /admin/ asks crawlers
+not to crawl the admin directory.
+
+Robots.txt does not secure private pages.
+</div>
+
+</div>
+</div>
+
+
+<div class="col-md-6">
+
+<div class="seo-card">
+
+<h3>Sitemap.xml</h3>
+
+<p>
+A sitemap is an XML file that contains
+important URLs of a website and helps
+search engines discover its pages.
+</p>
+
+<h5>Functions</h5>
+
+<ul>
+<li>Lists important website pages</li>
+<li>Helps search engines discover URLs</li>
+<li>Useful for large websites</li>
+<li>May include modification dates</li>
+<li>Supports page discovery</li>
+</ul>
+
+<h5>Example Code</h5>
+
+<pre>
+&lt;urlset
+xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
+
+  &lt;url&gt;
+    &lt;loc&gt;https://example.com/&lt;/loc&gt;
+  &lt;/url&gt;
+
+&lt;/urlset&gt;
+</pre>
+
+<div class="example">
+<strong>Explanation:</strong>
+The loc tag contains the URL
+of a website page that search
+engines can discover.
+</div>
+
+</div>
+</div>
+
+</div>
+
+<div class="table-box">
+
+<h4>Robots.txt vs Sitemap.xml</h4>
+
+<table class="table table-bordered">
+
+<thead>
+<tr>
+<th>Robots.txt</th>
+<th>Sitemap.xml</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Text file</td>
+<td>XML file</td>
+</tr>
+
+<tr>
+<td>Crawling instructions</td>
+<td>Website URL list</td>
+</tr>
+
+<tr>
+<td>Manages crawler access</td>
+<td>Helps discover pages</td>
+</tr>
+
+<tr>
+<td>Robots.txt</td>
+<td>Sitemap.xml</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
+</div>
+</section>
+
+
+<!-- DA PA -->
+
+<section class="section alternate" id="authority">
+
+<div class="container">
+
+<h2 class="section-title">
+DA vs PA
+</h2>
+
+<p class="subtitle">
+Domain Authority and Page Authority.
+</p>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<div class="seo-card">
+
+<h3>DA - Domain Authority</h3>
+
+<p>
+Domain Authority is a metric developed
+by Moz that predicts the ranking potential
+of an entire domain compared with
+other domains.
+</p>
+
+<h5>Features</h5>
+
+<ul>
+<li>Measures entire domain</li>
+<li>Score from 1 to 100</li>
+<li>Developed by Moz</li>
+<li>Useful for competitor comparison</li>
+<li>Uses link-related data and other signals</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+A website has a Domain Authority
+of 45 out of 100.
+</div>
+
+</div>
+</div>
+
+
+<div class="col-md-6">
+
+<div class="seo-card">
+
+<h3>PA - Page Authority</h3>
+
+<p>
+Page Authority is a Moz metric that
+predicts how well a specific webpage
+may rank in search engine results.
+</p>
+
+<h5>Features</h5>
+
+<ul>
+<li>Measures individual webpage</li>
+<li>Score from 1 to 100</li>
+<li>Developed by Moz</li>
+<li>Helps compare specific pages</li>
+<li>Useful for SEO analysis</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+A product page has a Page Authority
+of 30 out of 100.
+</div>
+
+</div>
+</div>
+
+</div>
+
+<div class="table-box">
+
+<h4>DA vs PA Comparison</h4>
+
+<table class="table table-bordered">
+
+<thead>
+<tr>
+<th>Feature</th>
+<th>DA</th>
+<th>PA</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Full Form</td>
+<td>Domain Authority</td>
+<td>Page Authority</td>
+</tr>
+
+<tr>
+<td>Measures</td>
+<td>Entire Domain</td>
+<td>Individual Page</td>
+</tr>
+
+<tr>
+<td>Score</td>
+<td>1-100</td>
+<td>1-100</td>
+</tr>
+
+<tr>
+<td>Developed By</td>
+<td>Moz</td>
+<td>Moz</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
+
+<div class="example">
+<strong>Important:</strong>
+DA and PA are third-party SEO metrics.
+They are not official Google ranking factors.
+</div>
+
+</div>
+</section>
+
+
+<!-- SEO TOOLS -->
+
+<section class="section" id="tools">
+
+<div class="container">
+
+<h2 class="section-title">
+Moz vs Semrush vs Ahrefs
+</h2>
+
+<p class="subtitle">
+Popular tools for SEO research and analysis.
+</p>
+
+<div class="row g-4">
+
+<!-- MOZ -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="seo-card">
+
+<h3>Moz</h3>
+
+<p>
+Moz is an SEO platform used for keyword
+research, backlink analysis, website
+optimization and authority checking.
+</p>
+
+<h5>Features</h5>
+
+<ul>
+<li>Domain Authority</li>
+<li>Page Authority</li>
+<li>Keyword Explorer</li>
+<li>Link Explorer</li>
+<li>Spam Score</li>
+<li>Site Crawl</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+Checking the DA and PA of a website.
+</div>
+
+<a href="https://moz.com/"
+target="_blank" class="tool-btn">
+Visit Moz
+</a>
+
+</div>
+</div>
+
+
+<!-- SEMRUSH -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="seo-card">
+
+<h3>Semrush</h3>
+
+<p>
+Semrush is a digital marketing platform
+used for keyword research, competitor
+analysis and website auditing.
+</p>
+
+<h5>Features</h5>
+
+<ul>
+<li>Keyword Research</li>
+<li>Domain Overview</li>
+<li>Site Audit</li>
+<li>Competitor Analysis</li>
+<li>Backlink Analytics</li>
+<li>Authority Score</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+Analyzing a competitor's keywords
+and website traffic estimates.
+</div>
+
+<a href="https://www.semrush.com/"
+target="_blank" class="tool-btn">
+Visit Semrush
+</a>
+
+</div>
+</div>
+
+
+<!-- AHREFS -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="seo-card">
+
+<h3>Ahrefs</h3>
+
+<p>
+Ahrefs is an SEO tool widely used for
+backlink research, keyword analysis,
+competitor research and site auditing.
+</p>
+
+<h5>Features</h5>
+
+<ul>
+<li>Site Explorer</li>
+<li>Keywords Explorer</li>
+<li>Backlink Analysis</li>
+<li>Content Explorer</li>
+<li>Site Audit</li>
+<li>Domain Rating</li>
+</ul>
+
+<div class="example">
+<strong>Example:</strong>
+Finding backlinks and keywords
+of a competitor's website.
+</div>
+
+<a href="https://ahrefs.com/"
+target="_blank" class="tool-btn">
+Visit Ahrefs
+</a>
+
+</div>
+</div>
+
+</div>
+
+<div class="table-box">
+
+<h4>SEO Tools Comparison</h4>
+
+<table class="table table-bordered">
+
+<thead>
+<tr>
+<th>Features</th>
+<th>Moz</th>
+<th>Semrush</th>
+<th>Ahrefs</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Keyword Research</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+
+<tr>
+<td>Backlink Analysis</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+
+<tr>
+<td>Site Audit</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+
+<tr>
+<td>Competitor Analysis</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+
+<tr>
+<td>Authority Metric</td>
+<td>DA / PA</td>
+<td>Authority Score</td>
+<td>DR / UR</td>
+</tr>
+
+</tbody>
+</table>
+
+<p class="mt-3">
+Feature availability depends on the tool and subscription plan.
+</p>
+
+</div>
+</div>
+</section>
+
+
+<!-- MOBILE SEO -->
+
+<section class="section alternate" id="mobile">
+
+<div class="container">
+
+<h2 class="section-title">
+Mobile SEO
+</h2>
+
+<p class="subtitle">
+Mobile-friendly website optimization.
+</p>
+
+<div class="row g-4 align-items-center">
+
+<div class="col-md-6">
+
+<img class="topic-img"
+style="height:360px"
+src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=900"
+alt="Mobile SEO">
+
+</div>
+
+<div class="col-md-6">
+
+<div class="seo-card">
+
+<h3>What is Mobile SEO?</h3>
+
+<p>
+Mobile SEO is the process of optimizing
+a website for smartphones and tablets.
+It helps provide a better mobile
+user experience and supports search
+engine visibility.
+</p>
+
+<h5>Mobile SEO Techniques</h5>
+
+<ul>
+<li>Responsive Website Design</li>
+<li>Fast Loading Speed</li>
+<li>Easy Navigation</li>
+<li>Readable Font Size</li>
+<li>Optimized Images</li>
+<li>Mobile Friendly Buttons</li>
+<li>Core Web Vitals</li>
+<li>Mobile Content Optimization</li>
+</ul>
+
+</div>
+</div>
+
+</div>
+
+<div class="example">
+
+<strong>Example:</strong>
+When a user opens a website on a mobile
+phone, the website should automatically
+adjust its images, text, buttons and
+navigation according to the screen size.
+
+</div>
+
+</div>
+</section>
+
+
+<!-- CONCLUSION -->
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-title">
+Benefits of SEO
+</h2>
+
+<p class="subtitle">
+Why SEO is important for websites.
+</p>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="seo-card">
+
+<h3>Traffic</h3>
+
+<p>
+Increase organic visitors through
+search engine results.
+</p>
+
+</div>
+</div>
+
+<div class="col-md-3">
+
+<div class="seo-card">
+
+<h3>Ranking</h3>
+
+<p>
+Improve website visibility in
+search engine results.
+</p>
+
+</div>
+</div>
+
+<div class="col-md-3">
+
+<div class="seo-card">
+
+<h3>Branding</h3>
+
+<p>
+Improve brand awareness and
+online reputation.
+</p>
+
+</div>
+</div>
+
+<div class="col-md-3">
+
+<div class="seo-card">
+
+<h3>Experience</h3>
+
+<p>
+Provide a faster and more
+user-friendly website.
+</p>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>SEO MASTER ACADEMY</h3>
+
+<p>
+Learn SEO | Improve Rankings | Grow Online
+</p>
+
+<p>
+Created for Educational Purpose
+</p>
+
+<p>
+© 2026 SEO Master Academy
+</p>
+
+<a href="#home" class="tool-btn">
+Back to Top
+</a>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
